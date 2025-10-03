@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Eucalyptus Model Viewer</title>
+    <meta charset="utf-8">
+    <meta name="description" content="&lt;model-viewer&gt; template">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link type="text/css" href="./styles.css" rel="stylesheet"/>
+  </head>
+
+  <style>
+    model-viewer {
+      width:100vw;
+      height: 100vh;
+      padding: auto;
+      background-color: #70a1ff;
+    }
+  </style>
+  
+  <body>
+
+   <model-viewer 
+   alt="Eucalyptus plant created in Cinema 4D"
+   src="assets/models/eucalyptus_single_mesh.glb" 
+   ar ar-modes="webxr scene-viewer quick-look" camera-controls tone-mapping="neutral" poster="poster.webp" shadow-intensity="1">
+    <div class="progress-bar hide" slot="progress-bar">
+        <div class="update-bar"></div>
+    </div>
+    <button slot="ar-button" id="ar-button">
+        View in your space
+    </button>
+    <!-- <div id="ar-prompt">
+        <img src="https://modelviewer.dev/shared-assets/icons/hand.png"> -->
+    </div>
+</model-viewer>
+
+
+
+     <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+    <script src="script.js"></script>
+    <!-- Loads <model-viewer> for browsers: -->
+   
+  </body>
+</html>
